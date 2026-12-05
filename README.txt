@@ -1,0 +1,1 @@
+Extract the entire ZIP, then open index.html in Chrome, Edge, Firefox, or another browser. Sample results are visible even without JavaScript; enable JavaScript for custom calculations. CSV files contain illustrative data only, not original coursework or client records. resume.pdf is the public resume. Keep all files together.

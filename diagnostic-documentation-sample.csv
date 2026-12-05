@@ -1,0 +1,4 @@
+Module,Function,Type,Data status
+Engine,Read fault codes,Diagnostic,Fictional sample
+ABS,View wheel speed,Live data,Fictional sample
+Battery,Read voltage,Live data,Fictional sample
